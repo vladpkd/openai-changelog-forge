@@ -16,7 +16,7 @@
   "scripts": {
     "start": "node index.mjs",
     "demo": "node index.mjs --demo --file examples/commits.txt --version 1.4.0",
-    "test": "node --test test/",
+    "test": "node --test",
     "lint": "node --check index.mjs && node --check src/*.mjs"
   },
   "keywords": [

@@ -21,6 +21,6 @@ jobs:
           node --check index.mjs
           for file in src/*.mjs test/*.mjs; do node --check "$file"; done
       - name: Unit tests (no API key needed)
-        run: node --test test/
+        run: node --test
       - name: Offline demo run
         run: node index.mjs --demo --file examples/commits.txt --version 0.0.0-ci
