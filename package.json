@@ -1,0 +1,35 @@
+{
+  "name": "openai-changelog-forge",
+  "version": "0.1.0",
+  "description": "Turn messy git history into a clean, human-readable CHANGELOG.md using the OpenAI Responses API and Structured Outputs.",
+  "type": "module",
+  "bin": {
+    "changelog-forge": "./index.mjs"
+  },
+  "main": "./index.mjs",
+  "files": [
+    "index.mjs",
+    "src/",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "start": "node index.mjs",
+    "demo": "node index.mjs --demo --file examples/commits.txt --version 1.4.0",
+    "test": "node --test test/",
+    "lint": "node --check index.mjs && node --check src/*.mjs"
+  },
+  "keywords": [
+    "openai",
+    "responses-api",
+    "structured-outputs",
+    "changelog",
+    "release-notes",
+    "cli",
+    "llm"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT"
+}

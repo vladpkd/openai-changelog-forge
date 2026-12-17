@@ -1,0 +1,11 @@
+- feat(api): add streaming responses endpoint (#412)
+- fix: prevent retry storm when rate limited (#409)
+- perf: cache model metadata lookups for 10 minutes
+- docs: document structured outputs schema (README)
+- chore: bump node to 20 in CI
+- fix(ui): align changelog table on narrow screens (#407)
+- Merge branch 'release/1.4'
+- feat: support --json output flag
+- refactor: extract render helpers into src/render.mjs
+- wip
+- security: mask API keys in verbose logs
